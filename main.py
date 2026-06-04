@@ -47,6 +47,9 @@ while not game_over:
         scoreboard.update_scoreboard()
         # ball.y_move *= -1
 
+    if scoreboard.l_score >= 10 or  scoreboard.r_score >= 10:
+        game_over=True
+
 
 
 screen.exitonclick()
